@@ -8,8 +8,8 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "C:/Users/elias/Desktop/M450 pico parkhaus/PiPicoW-PlatformIOBase/include",
-                "C:/Users/elias/Desktop/M450 pico parkhaus/PiPicoW-PlatformIOBase/src",
+                "C:/Users/elias/Documents/git projects/PiPicoW-PlatformIOBase/include",
+                "C:/Users/elias/Documents/git projects/PiPicoW-PlatformIOBase/src",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/Servo/src",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/cores/rp2040",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/cores/rp2040/api/deprecated",
@@ -95,7 +95,7 @@
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/cores/rp2040/freertos",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/include",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/variants/rpipicow",
-                "C:/Users/elias/Desktop/M450 pico parkhaus/PiPicoW-PlatformIOBase/.pio/libdeps/pico/Unity/src",
+                "C:/Users/elias/Documents/git projects/PiPicoW-PlatformIOBase/.pio/libdeps/pico/Unity/src",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/ADCInput/src",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/ArduinoOTA/src",
                 "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/AsyncUDP/src",
@@ -178,8 +178,8 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "C:/Users/elias/Desktop/M450 pico parkhaus/PiPicoW-PlatformIOBase/include",
-                    "C:/Users/elias/Desktop/M450 pico parkhaus/PiPicoW-PlatformIOBase/src",
+                    "C:/Users/elias/Documents/git projects/PiPicoW-PlatformIOBase/include",
+                    "C:/Users/elias/Documents/git projects/PiPicoW-PlatformIOBase/src",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/Servo/src",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/cores/rp2040",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/cores/rp2040/api/deprecated",
@@ -265,7 +265,7 @@
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/cores/rp2040/freertos",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/include",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/variants/rpipicow",
-                    "C:/Users/elias/Desktop/M450 pico parkhaus/PiPicoW-PlatformIOBase/.pio/libdeps/pico/Unity/src",
+                    "C:/Users/elias/Documents/git projects/PiPicoW-PlatformIOBase/.pio/libdeps/pico/Unity/src",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/ADCInput/src",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/ArduinoOTA/src",
                     "C:/Users/elias/.platformio/packages/framework-arduinopico/libraries/AsyncUDP/src",
